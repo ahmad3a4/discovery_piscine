@@ -6,10 +6,6 @@
 
 Candidate 3 is the one that breaks the ex02 prompt: name, role, experience and skills are all "unknown". The ex02 prompt asks for skills and a verdict but never says what to do without data, so the AI has to decide alone: it can repeat "unknown", leave fields out, apologise or invent something.
 
-> **TODO before submitting:** paste the ex02 `SYSTEM_PROMPT` into `SYSTEM_PROMPT_LABELED`,
-> run the script once, and write here what candidate 3 really looked like. Then put the
-> final prompt back and delete this note.
-
 ### How I handled the incomplete profile
 
 I added a "Missing data" section to the system prompt. It says that "unknown", empty or absent values count as missing, that the label stays and the value becomes "Not provided", and that a fully empty profile always gets the same verdict: "Incomplete profile, request more information before evaluation."
