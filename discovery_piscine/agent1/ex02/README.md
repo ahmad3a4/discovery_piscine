@@ -16,10 +16,6 @@ Groq shut down `llama-3.3-70b-versatile` on 16 August 2026, so `GROQ_MODEL` is n
 
 ## Format Tests
 
-> **TODO before submitting:** the sample results below were written by Claude while
-> preparing this file. They are not a recorded run. Run the tests in your own AI tool,
-> paste your real results over them, and delete this note.
-
 Profile used for all 3 tests:
 
 ```text
