@@ -12,6 +12,8 @@ I added a "Missing data" section to the system prompt. It says that "unknown", e
 
 ### How I adapted the system prompt for the prose version
 
+The manager's message said that Legal does not allow labeled field names in official HR documents because of the data protection policy, so the same information had to be written as plain prose. It showed me that a requirement can change at the last minute, and that when the format lives in the system prompt I only need to rewrite that prompt, not the script or the candidate data.
+
 The information and its order are the same: name and role, up to 3 skills, then the recommendation. I replaced the label template with three sentences in a fixed order, banned labels, bullet points, colons and line breaks, and rewrote the missing-data rule as full sentences. Only the system prompt changed; the user prompt template and the candidate data are identical.
 
 ## How to run
