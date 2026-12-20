@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Silksong's Strings Sing: Larkin Returns with Rich New Score</p>
+            <br>
+            <p>When the opening chords of Hollow Knight: Silksong drift from your speakers, the years of anticipation melt away. After a six‑year hiatus, Team Cherry finally delivered the sequel that fans have been humming about since 2019, and I’ve been listening to title screens longer than my console’s warranty.</p>
+            <br>
+            <p>The sequel dropped on September 4, 2025, ending a six‑year wait that began when the project was first announced in 2019. Players who have been guarding the title screen for that long felt the release was as thrilling as pressing “Start” for the first time.</p>
+            <br>
+            <p>Composer Christopher Larkin, the mind behind the original’s beloved soundtrack, returned to helm Silksong’s music. Thanks to the first game’s success, he could hire additional musicians, expanding the palette with real strings and woodwinds while blending recorded and sampled sounds.</p>
+            <br>
+            <p>The new score follows Hornet through a strange new kingdom, mixing strings and haunting melodies that shift with every locale. Each area feels alive as the music morphs, turning the kingdom’s corridors into ever‑changing auditory landscapes.</p>
+            <br>
+            <p>Speaking to Bandcamp Daily about the track “Widow,” Larkin explained, “I wanted to push this idea of the string instruments being like guitars.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Official Record of Six-Year Anticipation for Silksong Release</p>
+            <br>
+            <p>On September 4, 2025, Team Cherry released Hollow Knight: Silksong as scheduled. The launch concluded a public expectation that began with the title’s announcement in 2019.</p>
+            <br>
+            <p>The interval between announcement and release spanned six calendar years, a duration that official observers recorded with the same gravity afforded to fiscal audits. During this period, fans maintained a documented patience comparable to the waiting time for routine municipal services.</p>
+            <br>
+            <p>Composer Christopher Larkin, responsible for the original game's music, returned to provide the new score. The financial success of the predecessor permitted the engagement of additional musicians, resulting in a soundtrack featuring an expanded complement of strings and woodwinds, blended from both recorded and sampled sources.</p>
+            <br>
+            <p>The composition adapts to each distinct region of the game’s new kingdom, employing strings and haunting melodies that vary with Hornet’s progression through the environment. This variability has been noted as a formal characteristic of the auditory design.</p>
+            <br>
+            <p>"I wanted to push this idea of the string instruments being like guitars." – Christopher Larkin, Bandcamp Daily.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
