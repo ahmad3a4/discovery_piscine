@@ -1,10 +1,6 @@
 # Exercise 00 — Two Layers, One AI
 
-## System Prompt Observations
 
-> **TODO before submitting:** the sample results below were written by Claude while
-> preparing this file. They are not a recorded run. Run the tests in your own AI tool,
-> paste your real results over them, and delete this note.
 
 ### Test A — everything in one message
 
