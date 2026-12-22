@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Postings</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .section-title { font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: var(--space-md); }
+        .language-section + .language-section { margin-top: var(--space-lg); }
+        /* Arabic reads right to left, so the green border moves to the right */
+        [dir="rtl"] .posting { border-left: 1px solid var(--color-rule); border-right: 5px solid var(--color-accent); }
+        [dir="rtl"] .posting-number { letter-spacing: 0; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Communications</p>
+            <h1 class="publication-name">We're Hiring</h1>
+            <p class="publication-tagline">Come build something worth building.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="language-section" lang="en" dir="ltr">
+            <h2 class="section-title">English</h2>
+            <div class="postings-list">
+                        <div class="posting">
+            <div class="posting-number">Position 1</div>
+            <p>Backend Developer: Own a core piece of our data pipeline</p>
+            <p>You’ll feel the thrill of debugging like a perfect combo in a rhythm game. We are rebuilding our data pipeline, and you will own a significant part of it from day one.</p>
+            <p>TEAM: Infrastructure, 6 engineers</p>
+            <p>CONTRACT: Full-time, hybrid (2 days on-site per week)</p>
+            <p>START: ASAP</p>
+            <p>SALARY: competitive, based on experience</p>
+            <p>REQUIRED:</p>
+            <p>- Python or Go</p>
+            <p>- REST APIs</p>
+            <p>- basic knowledge of Docker</p>
+            <p>NICE TO HAVE:</p>
+            <p>- Kubernetes</p>
+            <p>- experience with high-traffic systems</p>
+            <p>Join us now and shape the future of our data flow.</p>
+        </div>
+
+        <div class="posting">
+            <div class="posting-number">Position 2</div>
+            <p>Brand Designer: Lead the visual identity refresh, not just execute</p>
+            <p>You’ll be tweaking logos while the synthwave soundtrack pumps you up. We are refreshing our visual identity this year, and you will lead the work.</p>
+            <p>TEAM: Marketing, reports to Head of Brand</p>
+            <p>CONTRACT: Full-time or freelance (open to both)</p>
+            <p>START: Flexible</p>
+            <p>REQUIRED:</p>
+            <p>- Strong portfolio</p>
+            <p>- Figma</p>
+            <p>- Experience with brand identity systems</p>
+            <p>NICE TO HAVE:</p>
+            <p>- Motion design</p>
+            <p>- Experience in B2B SaaS</p>
+            <p>Join us now and shape the brand that will define the next era.</p>
+        </div>
+
+        <div class="posting">
+            <div class="posting-number">Position 3</div>
+            <p>Head of Customer Success: Define CS processes for next growth phase</p>
+            <p>You’ll conduct client relationships like a maestro riffing a legendary game soundtrack.</p>
+            <p>We are scaling our startup, and you will define the CS processes for the next phase of growth.</p>
+            <p>TEAM: Leading a team of 5 CSMs</p>
+            <p>CONTRACT: Full-time, on-site (Paris)</p>
+            <p>START: Q3</p>
+            <p>REQUIRED:</p>
+            <p>- 5+ years in customer success</p>
+            <p>- experience managing a team</p>
+            <p>- CRM tools</p>
+            <p>- English and French</p>
+            <p>NICE TO HAVE:</p>
+            <p>- Experience in a scaling startup</p>
+            <p>- data-driven approach to retention</p>
+            <p>Join us now and shape the future of customer success.</p>
+        </div>
+            </div>
+        </section>
+
+        <section class="language-section" lang="ar" dir="rtl">
+            <h2 class="section-title">العربية</h2>
+            <div class="postings-list">
+                        <div class="posting">
+            <div class="posting-number">الوظيفة 1</div>
+            <p>مطور Backend (Backend Developer): تملك جزءًا أساسيًا من خط أنابيب البيانات</p>
+            <p>ستشعر بإثارة تصحيح الأخطاء كأنك تحقق إيقاعًا مثاليًا في لعبة إيقاع. نحن نعيد بناء خط أنابيب البيانات، وستمتلك جزءًا كبيرًا منه منذ اليوم الأول.</p>
+            <p>الفريق: Infrastructure, 6 engineers</p>
+            <p>نوع العقد: Full-time, hybrid (2 days on-site per week)</p>
+            <p>تاريخ البدء: ASAP</p>
+            <p>الراتب: competitive, based on experience</p>
+            <p>المتطلبات:</p>
+            <p>- Python or Go</p>
+            <p>- REST APIs</p>
+            <p>- basic knowledge of Docker</p>
+            <p>مهارات إضافية مفضلة:</p>
+            <p>- Kubernetes</p>
+            <p>- experience with high-traffic systems</p>
+            <p>قدّم الآن وساهم في تشكيل مستقبل تدفق البيانات.</p>
+        </div>
+
+        <div class="posting">
+            <div class="posting-number">الوظيفة 2</div>
+            <p>مصمم علامة تجارية (Brand Designer): قيادة تجديد الهوية البصرية، لا مجرد تنفيذ</p>
+            <p>ستقوم بتعديل الشعارات بينما يرفعك مقطع السِنثوايف الخلفي. نحن نجدد هويتنا البصرية هذا العام، وستقود العمل.</p>
+            <p>الفريق: Marketing, reports to Head of Brand</p>
+            <p>نوع العقد: Full-time or freelance (open to both)</p>
+            <p>تاريخ البدء: Flexible</p>
+            <p>المتطلبات:</p>
+            <p>- محفظة أعمال قوية</p>
+            <p>- Figma</p>
+            <p>- خبرة في أنظمة هوية العلامة التجارية</p>
+            <p>مهارات إضافية مفضلة:</p>
+            <p>- تصميم الحركة</p>
+            <p>- خبرة في B2B SaaS</p>
+            <p>انضم الآن لتصنع هوية ستُذكر لعقود.</p>
+        </div>
+
+        <div class="posting">
+            <div class="posting-number">الوظيفة 3</div>
+            <p>رئيس نجاح العملاء (Head of Customer Success): دور استراتيجي لتحديد عمليات CS</p>
+            <p>ستدير علاقات العملاء كأنك تعزف سيمفونية لعبة أسطورية.</p>
+            <p>نحن ننمو في شركتنا الناشئة، وستحدد عمليات CS للمرحلة التالية من النمو.</p>
+            <p>الفريق: Leading a team of 5 CSMs</p>
+            <p>نوع العقد: Full-time, on-site (Paris)</p>
+            <p>تاريخ البدء: Q3</p>
+            <p>المتطلبات:</p>
+            <p>- 5+ سنوات في نجاح العملاء</p>
+            <p>- خبرة في إدارة فريق</p>
+            <p>- أدوات CRM</p>
+            <p>- الإنجليزية والفرنسية</p>
+            <p>مهارات إضافية مفضلة:</p>
+            <p>- خبرة في شركة ناشئة سريعة النمو</p>
+            <p>- نهج قائم على البيانات للاحتفاظ بالعملاء</p>
+            <p>انضم الآن وساهم في تشكيل مستقبل نجاح العملاء.</p>
+        </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 2x0 &mdash; Two Minds, One Voice &mdash; Discovery Piscine AI</p>
+    </footer>
+
+</body>
+</html>

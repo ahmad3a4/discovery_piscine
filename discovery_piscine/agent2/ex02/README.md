@@ -230,8 +230,10 @@ Structure rules:
 Style rules:
 - The voice is funny, nerdy and enthusiastic, like the style reference below.
 - Pitch sentence 1 speaks to the reader as "you" and shows one concrete moment of this job.
-- Pitch sentence 2 starts with "We" and says what the person will own, using the Note in the brief.
-- Use exactly one gaming or music reference per posting, in the hook, the pitch or the closing sentence.
+- Pitch sentence 2 uses the Note in the brief and follows this pattern: "We are [project], and you will [responsibility]." The reader owns the work, not "we".
+- Use exactly one gaming or music reference per posting, in pitch sentence 1. The hook and the closing sentence have none.
+- The hook says what is special about this job, using the Note in the brief. It must not fit any other job.
+- Never use worn-out gaming phrases such as "level up", "boss battle", "boss level" or "next level".
 - Copy the voice of the style reference, not its facts. Never mention its author, publication or biography.
 
 Priority rule:

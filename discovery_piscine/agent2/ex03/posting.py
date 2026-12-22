@@ -388,8 +388,10 @@ Structure rules:
 Style rules:
 - The voice is funny, nerdy and enthusiastic, like the style reference below.
 - Pitch sentence 1 speaks to the reader as "you" and shows one concrete moment of this job.
-- Pitch sentence 2 starts with "We" and says what the person will own, using the Note in the brief.
-- Use exactly one gaming or music reference per posting, in the hook, the pitch or the closing sentence.
+- Pitch sentence 2 uses the Note in the brief and follows this pattern: "We are [project], and you will [responsibility]." The reader owns the work, not "we".
+- Use exactly one gaming or music reference per posting, in pitch sentence 1. The hook and the closing sentence have none.
+- The hook says what is special about this job, using the Note in the brief. It must not fit any other job.
+- Never use worn-out gaming phrases such as "level up", "boss battle", "boss level" or "next level".
 - Copy the voice of the style reference, not its facts. Never mention its author, publication or biography.
 
 Priority rule:
@@ -421,7 +423,7 @@ All the rules above still apply: same order, same limits, same voice, structure 
 - Keep every fact from the English posting. Add nothing and remove nothing.
 - Adapt the jokes so they are funny in Arabic. Do not translate them word for word.
 - On the first line, translate the position and keep the English position in parentheses: [Arabic position] ([English position]): [hook]
-- Pitch sentence 2 speaks as the company ("we"), as in English.
+- In pitch sentence 2, the company speaks as "we" and the reader owns the work, as in English.
 - Replace the English labels with exactly these labels:
   TEAM = الفريق
   CONTRACT = نوع العقد
@@ -429,7 +431,13 @@ All the rules above still apply: same order, same limits, same voice, structure 
   SALARY = الراتب
   REQUIRED = المتطلبات
   NICE TO HAVE = مهارات إضافية مفضلة
-- Keep tool and technology names in Latin letters, such as Python, Docker, Figma, CRM and B2B SaaS.
+- Translate everything after the labels too, including every requirement. Examples:
+  Full-time, hybrid (2 days on-site per week) = دوام كامل، هجين (يومان في المكتب أسبوعيًا)
+  ASAP = في أقرب وقت ممكن
+  Q3 = الربع الثالث
+  basic knowledge of Docker = معرفة أساسية بـ Docker
+- Translate technical terms by meaning, not word by word: data pipeline = نظام معالجة البيانات
+- Only the position in parentheses and tool or technology names stay in Latin letters, such as Python, Docker, Figma, CRM and B2B SaaS.
 - Write only the Arabic posting, with no English version and no comments.
 """
 

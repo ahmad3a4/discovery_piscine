@@ -26,4 +26,4 @@ Structure should take priority, because a posting that the ATS cannot read or th
 I chose this paragraph from my persona test because it shows the voice in action, with short confessions, very specific details and a joke at the end, while my bio only describes it.
 
 **How the style reference changed the output (2 sentences):**
-TODO: write this after running ex02/posting.py. Compare the pitch in index.html with Test C, where the style was only described in words.
+In Test C, where I only described the style, the AI used general gaming phrases such as "press Start", but with the style reference my first run opened with a small, concrete scene, "debugging a streaming API while the server hums like a synthwave track", which is closer to the detailed moments in my excerpt. It did not fix everything, because the hook was still a gaming cliché ("like a boss battle"), so I also had to ban those phrases in the system prompt.
