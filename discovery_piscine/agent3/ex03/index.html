@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outreach Emails</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Sales Outreach</p>
+            <h1 class="publication-name">Prospect Emails</h1>
+            <p class="publication-tagline">Data-driven. Personal. Actually sent.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Version 1: original emails</h2>
+        <div class="emails-list">
+                    <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Hello Sophie,</p>
+            <br>
+            <p>Managing patient data across Excel and paper for a 120‑person team must be stretching your operations daily.</p>
+            <p>The upcoming Q3 audit adds pressure to get a centralized system in place quickly.</p>
+            <p>We build software that could reduce the manual workload you’re facing.</p>
+            <p>Would a brief call next week to explore how we might help before the audit be useful?</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Hello Marcus,</p>
+            <p>Managing 12 active sites with WhatsApp groups and printed schedules must make real‑time visibility a constant challenge.</p>
+            <p>Delays in incident reporting can quickly ripple across a workforce of 340 employees.</p>
+            <p>We build software that aims to simplify coordination for operations leaders like yourself.</p>
+            <p>Would a brief call next week be useful to explore whether we could help address those visibility gaps?</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Hello,</p>
+            <br>
+            <p>Rather than assume, could you share what your primary goals are for the next quarter?</p>
+            <br>
+            <p>Which tools are you currently using to manage your workflows?</p>
+            <br>
+            <p>Are there any specific challenges you’re looking to address soon?</p>
+            <br>
+            <p>Would a brief call next week work to explore how we might help?</p>
+        </div>
+        </div>
+
+        <h2 class="section-title">Version 2: data may be outdated</h2>
+        <div class="emails-list">
+                    <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Hello Sophie,</p>
+            <br>
+            <p>Preparing for the Q3 audit must be adding pressure while juggling Excel and paper‑based patient records.</p>
+            <br>
+            <p>With a team of about 120, the manual workload likely feels heavy without a centralized data system.</p>
+            <br>
+            <p>Are you still relying on Excel and paper records for patient information?</p>
+            <br>
+            <p>If the priority has shifted, could you share who is handling the audit preparation today?</p>
+            <br>
+            <p>Would a brief chat next week be useful to explore how we might help?</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 2</div>
+            <p>Hello Marcus,</p>
+            <p>Managing operations across 12 active sites for a 340‑person team must keep you busy.</p>
+            <p>I’m curious whether you still rely on WhatsApp groups and printed schedules for site coordination.</p>
+            <p>Real‑time visibility and quick incident reporting are often tough with those tools.</p>
+            <p>If you’ve shifted focus, who now looks after site visibility and reporting?</p>
+            <p>Would a brief chat this week be useful to explore what matters most for you now?</p>
+        </div>
+
+        <div class="email-card">
+            <div class="email-number">Client 3</div>
+            <p>Hello,</p>
+            <br>
+            <p>Curious what projects are taking priority for you right now.</p>
+            <br>
+            <p>Wondering if there’s a particular challenge you’re focused on solving this quarter.</p>
+            <br>
+            <p>Do you have someone else who leads that effort today?</p>
+            <br>
+            <p>Would you be open to a quick chat to see if we might help?</p>
+        </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 3x0 &mdash; Feed the Machine &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const list = document.querySelector(".emails-list");
+        if (list && list.children.length === 0) {
+            list.innerHTML = '<p class="empty-state">Run outreach.py to see outreach emails here.</p>';
+        }
+    </script>
+</body>
+</html>
