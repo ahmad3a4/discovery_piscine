@@ -296,6 +296,17 @@ def load_jobs(filepath: str = JOBS_FILE) -> list:
 # Generate index.html
 # ============================================================
 
+def find_untranslated_lines(posting: str) -> list:
+    """Return the labeled lines of an Arabic posting whose value has no Arabic letters."""
+    labels = ("الفريق", "نوع العقد", "تاريخ البدء", "الراتب")
+    untranslated = []
+    for line in posting.split("\n"):
+        label, _, value = line.strip().partition(":")
+        if label.strip() in labels and not re.search("[\u0621-\u064A]", value):
+            untranslated.append(line.strip())
+    return untranslated
+
+
 def format_postings(postings: list, label: str) -> str:
     """Turn a list of posting strings into HTML <div class='posting'> blocks."""
     html_postings = []
@@ -389,6 +400,8 @@ Style rules:
 - The voice is funny, nerdy and enthusiastic, like the style reference below.
 - Pitch sentence 1 speaks to the reader as "you" and shows one concrete moment of this job.
 - Pitch sentence 2 uses the Note in the brief and follows this pattern: "We are [project], and you will [responsibility]." The reader owns the work, not "we".
+- Put both pitch sentences on the same line.
+- If the Note names no project, start sentence 2 with "You will". Never turn a requirement or a nice-to-have into a fact about the company.
 - Use exactly one gaming or music reference per posting, in pitch sentence 1. The hook and the closing sentence have none.
 - The hook says what is special about this job, using the Note in the brief. It must not fit any other job.
 - Never use worn-out gaming phrases such as "level up", "boss battle", "boss level" or "next level".
@@ -439,6 +452,20 @@ All the rules above still apply: same order, same limits, same voice, structure 
 - Translate technical terms by meaning, not word by word: data pipeline = نظام معالجة البيانات
 - Only the position in parentheses and tool or technology names stay in Latin letters, such as Python, Docker, Figma, CRM and B2B SaaS.
 - Write only the Arabic posting, with no English version and no comments.
+
+Here is a complete example for another job. Copy its pattern and its language, not its facts:
+محلل بيانات (Data Analyst): حوّل الأرقام إلى قرارات واضحة
+ستلاحق رقمًا غريبًا في جدول طويل كأنك تبحث عن غرفة سرية في لعبتك المفضلة. نحن نبني لوحات متابعة جديدة، وستكون مسؤولًا عن تصميمها.
+الفريق: فريق البيانات، 3 محللين
+نوع العقد: دوام كامل، هجين (3 أيام في المكتب أسبوعيًا)
+تاريخ البدء: في أقرب وقت ممكن
+الراتب: تنافسي، حسب الخبرة
+المتطلبات:
+- SQL أو Python
+- معرفة أساسية بـ Excel
+مهارات إضافية مفضلة:
+- خبرة في Tableau
+قدّم الآن، فاللوحة الأولى تنتظر لمستك.
 """
 
 ARABIC_USER_PROMPT_TEMPLATE = """
@@ -452,6 +479,7 @@ Here is the English posting that was published for it:
 
 Write the Arabic version of this posting, following your instructions.
 It must feel like it was written by the same person, for the same company.
+Every value after a label must be in Arabic. Never copy an English phrase from the posting.
 """
 
 
@@ -479,7 +507,19 @@ if __name__ == "__main__":
 
         print(f"  [Arabic]  Processing job {i}/{len(jobs)}...")
         user_prompt = ARABIC_USER_PROMPT_TEMPLATE.format(job_brief=job, english_posting=english)
-        arabic_postings.append(call_ai(arabic_system_prompt, user_prompt))
+        arabic = call_ai(arabic_system_prompt, user_prompt)
+
+        # Check the result: if a value is still in English, ask one more time
+        english_lines = find_untranslated_lines(arabic)
+        if english_lines:
+            print("  Some lines are still in English. Asking again...")
+            arabic = call_ai(arabic_system_prompt, user_prompt
+                             + "\nA first version left these lines in English:\n"
+                             + "\n".join(english_lines)
+                             + "\nWrite the whole posting again with every value in Arabic.")
+            for line in find_untranslated_lines(arabic):
+                print(f"  [WARNING] Still in English: {line}")
+        arabic_postings.append(arabic)
 
     print()
     generate_html(english_postings, arabic_postings)

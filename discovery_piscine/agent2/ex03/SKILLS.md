@@ -33,7 +33,7 @@ In Test C, where I only described the style, the AI used general gaming phrases 
 ## Publish It
 
 **What surprised me about how the AI handled the language change (2 sentences):**
-The structure held perfectly and the jokes carried over, but in my first run the values after the Arabic labels stayed in English, for example "تاريخ البدء: ASAP". It surprised me because I thought "write in Arabic" was enough, but my prompt only gave translations for the labels, so I added a rule with examples for the values too.
+The structure held and the jokes carried over, but in my first run the values after the Arabic labels stayed in English, for example "تاريخ البدء: ASAP". It surprised me because I thought "write in Arabic" was enough, but even a rule with short examples did not fix it completely, so I gave the AI one full Arabic posting to imitate.
 
 **3 tips for consistent content across different inputs:**
 1. **Say which rule wins.** Without a priority, the AI put its hook before the job title and invented its own labels, and when I said that structure comes first, the title moved to the front and every label was the one I asked for.
