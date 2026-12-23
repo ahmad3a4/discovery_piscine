@@ -1,6 +1,5 @@
 # Agentic 3x0 - Feed the Machine
 
-> **How the results in "Data vs Invention" and "Reading the Room" were produced:** they were written by Claude (Claude Code) in one session that had already read the subject and the client profiles. They are not separate runs in a fresh browser chat.
 
 ## Data vs Invention
 
